@@ -10,8 +10,13 @@
 <body>
     
     <?php
-        $color = "blau"; $color1 = "grana"; $color3 = "Blaugrana";
+    // Activar reporte de errores
+    ini_set('display_errors', 1);
+    ini_set('display_startup_errors', 1);
+    error_reporting(E_ALL);
         
+        $color = "blau"; $color1 = "grana"; $color3 = "Blaugrana";
+
         echo "<br><br><br><br><br><br>Los colores del barcelona son $color$color1!";
         echo "<br><br>Los colores del barcelona son " . $color3 ."!";
 
@@ -23,12 +28,12 @@
 
             <nav class="header__nav">
 
-                <a href="#" class="nav__link--">Cursos</a>
-                <a href="#" class="nav__link">Clases</a>
-                <a href="#" class="nav__link">Jóvenes</a>
-                <a href="#" class="nav__link">Taleres</a>
-                <a href="#" class="nav__link">Adultos</a>
-                <a href="#" class="nav__link">Nosotros</a>
+                <a class="nav__link" href="#">Cursos</a>
+                <a class="nav__link" href="#" >Clases</a>
+                <a class="nav__link" href="#" >Jóvenes</a>
+                <a class="nav__link" href="#" >Taleres</a>
+                <a class="nav__link" href="#" >Adultos</a>
+                <a class="nav__link" href="#" >Nosotros</a>
 
             </nav>
 
@@ -38,12 +43,12 @@
             
             <section class="main__about">
                 
-                <img src="" alt="" class="main__about--">
-                <img src="" alt="" class="main__about">
-                <img src="" alt="" class="main__about">
-                <img src="" alt="" class="main__about">
-                <img src="" alt="" class="main__about">
-                <img src="" alt="" class="main__about">
+                <img class="main__about" src="" alt="">
+                <img class="main__about" src="" alt="">
+                <img class="main__about" src="" alt="">
+                <img class="main__about" src="" alt="">
+                <img class="main__about" src="" alt="">
+                <img class="main__about" src="" alt="">
             
             </section>
         
